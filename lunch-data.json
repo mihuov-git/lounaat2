@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-10-30T08:33:59.556Z",
-  "dateLabel": "perjantaina 30.10.2026",
-  "weekdayName": "perjantai",
+  "generatedAt": "2026-12-01T22:32:26.300Z",
+  "dateLabel": "keskiviikkona 2.12.2026",
+  "weekdayName": "keskiviikko",
   "mode": "automatic",
   "results": [
     {
@@ -10,9 +10,12 @@
       "subtitle": "Raflaamo",
       "price": "14,80 €",
       "url": "https://www.raflaamo.fi/fi/ravintola/turku/grill-it-marina-turku/menu/lounas",
-      "items": [],
-      "status": "missing",
-      "message": "Tämän päivän rivejä ei löytynyt lähdesivulta."
+      "items": [
+        "Teriyakikastikkeella kuorrutettua broileria ja seesaminsiemeniä",
+        "Pinaatti-kasvispihvit ja puolukkahilloa"
+      ],
+      "status": "ok",
+      "message": ""
     },
     {
       "key": "viidesNayttamo",
@@ -31,11 +34,8 @@
       "price": "13,50 €",
       "url": "https://www.frescoravintolat.fi/lounas/aitiopaikan-lounaslista/",
       "items": [
-        "Hot honey kanaa ja chili-hunajakastiketta L, kermaviiliä L,G, ranskalaisia M,G",
-        "Bataatti-jauhelihavuoka L,G",
-        "Sriracha-pepperonipiirakka L",
-        "Paahdettua kurpitsakeittoa L,G",
-        "13,50 €"
+        "Perinteisiä laatikoita,",
+        "rosollia, waldorfia, sienisalaatti ja"
       ],
       "status": "ok",
       "message": ""
