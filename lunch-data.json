@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T04:20:22.205Z",
-  "dateLabel": "keskiviikkona 2.12.2026",
-  "weekdayName": "keskiviikko",
+  "generatedAt": "2026-12-03T00:20:27.535Z",
+  "dateLabel": "torstaina 3.12.2026",
+  "weekdayName": "torstai",
   "mode": "automatic",
   "results": [
     {
@@ -11,8 +11,8 @@
       "price": "14,80 €",
       "url": "https://www.raflaamo.fi/fi/ravintola/turku/grill-it-marina-turku/menu/lounas",
       "items": [
-        "Teriyakikastikkeella kuorrutettua broileria ja seesaminsiemeniä",
-        "Pinaatti-kasvispihvit ja puolukkahilloa"
+        "Fish & Chips, tartarkastiketta, keitettyjä herneitä ja sitruunalohkoja",
+        "Yrttinen kurpitsa-bataattivuoka härkiksellä"
       ],
       "status": "ok",
       "message": ""
@@ -34,8 +34,10 @@
       "price": "13,50 €",
       "url": "https://www.frescoravintolat.fi/lounas/aitiopaikan-lounaslista/",
       "items": [
-        "Perinteisiä laatikoita,",
-        "rosollia, waldorfia, sienisalaatti ja"
+        "Kaalikääryleet ja perunamuhennos L,G, puolukkahillo",
+        "Broileri tortillat L, salsaa M,G ja kermaviiliä L,G",
+        "Marokkolainen kasvispata V,M,G, riisi M,G",
+        "Linssikeittoa V,M,G"
       ],
       "status": "ok",
       "message": ""
