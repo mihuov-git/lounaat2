@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T22:21:09.611Z",
-  "dateLabel": "torstaina 10.12.2026",
-  "weekdayName": "torstai",
+  "generatedAt": "2026-12-10T22:30:56.077Z",
+  "dateLabel": "perjantaina 11.12.2026",
+  "weekdayName": "perjantai",
   "mode": "automatic",
   "results": [
     {
@@ -11,8 +11,9 @@
       "price": "14,80 €",
       "url": "https://www.raflaamo.fi/fi/ravintola/turku/grill-it-marina-turku/menu/lounas",
       "items": [
-        "Täyteläistä Butter Chicken voikanaa ja jogurttikastiketta",
-        "Portobelloraviolit herkkusienikastikkeessa"
+        "Aasialainen lihapata",
+        "Harissa-maustettua kukkakaalia tomaattikastikkeessa",
+        "Lisukkeena tarjoilemme: nuudeliwok ja kasvisriisiä"
       ],
       "status": "ok",
       "message": ""
@@ -34,10 +35,11 @@
       "price": "13,50 €",
       "url": "https://www.frescoravintolat.fi/lounas/aitiopaikan-lounaslista/",
       "items": [
-        "Savustettua lohta M,G, tartar L,G, tilliperunat L,G",
-        "Metsästäjän lihapullat ja perunamuhennos L,G",
-        "Juures pyttipannu L,G",
-        "Savupaprikakeittoa L,G"
+        "13,50 €",
+        "Sisältää lämpimän ruuan, monipuolisen salaattipöydän, FresCon leivät ja levitteen, ruokajuomana kotikalja ja vesi sekä jälkiruokakahvi tai -tee.",
+        "12,10 €",
+        "Sisältää päivän keiton, monipuolisen salaattipöydän, FresCon leivät ja levitteen, ruokajuomana kotikalja ja vesi sekä jälkiruokakahvi tai -tee.",
+        "Villa Lokari, Eurajoki"
       ],
       "status": "ok",
       "message": ""
