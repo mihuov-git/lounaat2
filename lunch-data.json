@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T03:32:22.127Z",
-  "dateLabel": "tiistaina 15.12.2026",
-  "weekdayName": "tiistai",
+  "generatedAt": "2026-12-15T22:56:49.462Z",
+  "dateLabel": "keskiviikkona 16.12.2026",
+  "weekdayName": "keskiviikko",
   "mode": "automatic",
   "results": [
     {
@@ -11,8 +11,8 @@
       "price": "14,80 €",
       "url": "https://www.raflaamo.fi/fi/ravintola/turku/grill-it-marina-turku/menu/lounas",
       "items": [
-        "Viherpippurilla maustettua naudanlihastroganoffia",
-        "Pinaatti-kasvispihvit ja puolukkahilloa"
+        "Talon friteerattua kanaa, valkosipulimajoneesia ja lime-tomaattisalsaa",
+        "Mausteista munakoiso-kikhernepaistosta"
       ],
       "status": "ok",
       "message": ""
@@ -33,9 +33,14 @@
       "subtitle": "Fresco Ravintolat",
       "price": "13,50 €",
       "url": "https://www.frescoravintolat.fi/lounas/aitiopaikan-lounaslista/",
-      "items": [],
-      "status": "missing",
-      "message": "Tämän päivän rivejä ei löytynyt lähdesivulta."
+      "items": [
+        "Wokattua naudanlihaa ja kasviksia M,G, basmatiriisi M,G",
+        "Jauheliha täytteiset paprikat L,G, basilika-kermaviili L,G",
+        "Pinaatti-feta-pastagratiini L",
+        "Päärynä-aurajuustokeittoa L,G"
+      ],
+      "status": "ok",
+      "message": ""
     }
   ]
 }
