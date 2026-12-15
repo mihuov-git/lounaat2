@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:26:49.961Z",
+  "generatedAt": "2026-12-15T03:32:22.127Z",
   "dateLabel": "tiistaina 15.12.2026",
   "weekdayName": "tiistai",
   "mode": "automatic",
@@ -33,14 +33,9 @@
       "subtitle": "Fresco Ravintolat",
       "price": "13,50 €",
       "url": "https://www.frescoravintolat.fi/lounas/aitiopaikan-lounaslista/",
-      "items": [
-        "Kievinkanaa L, paprikamajoneesia L,G, lohkoperunat M,G",
-        "Riistakiusaus L,G, puolukkahillo",
-        "Porkkanaohukaiset L, yrttiperunat L,G",
-        "Makkarakeittoa M,G"
-      ],
-      "status": "ok",
-      "message": ""
+      "items": [],
+      "status": "missing",
+      "message": "Tämän päivän rivejä ei löytynyt lähdesivulta."
     }
   ]
 }
