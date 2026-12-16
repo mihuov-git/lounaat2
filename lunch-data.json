@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:09:29.955Z",
+  "generatedAt": "2026-12-16T02:15:28.952Z",
   "dateLabel": "keskiviikkona 16.12.2026",
   "weekdayName": "keskiviikko",
   "mode": "automatic",
@@ -33,14 +33,9 @@
       "subtitle": "Fresco Ravintolat",
       "price": "13,50 €",
       "url": "https://www.frescoravintolat.fi/lounas/aitiopaikan-lounaslista/",
-      "items": [
-        "Wokattua naudanlihaa ja kasviksia M,G, basmatiriisi M,G",
-        "Jauheliha täytteiset paprikat L,G, basilika-kermaviili L,G",
-        "Pinaatti-feta-pastagratiini L",
-        "Päärynä-aurajuustokeittoa L,G"
-      ],
-      "status": "ok",
-      "message": ""
+      "items": [],
+      "status": "missing",
+      "message": "Tämän päivän rivejä ei löytynyt lähdesivulta."
     }
   ]
 }
