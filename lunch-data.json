@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T02:55:29.632Z",
-  "dateLabel": "keskiviikkona 16.12.2026",
-  "weekdayName": "keskiviikko",
+  "generatedAt": "2026-12-17T08:21:49.987Z",
+  "dateLabel": "torstaina 17.12.2026",
+  "weekdayName": "torstai",
   "mode": "automatic",
   "results": [
     {
@@ -11,8 +11,8 @@
       "price": "14,80 €",
       "url": "https://www.raflaamo.fi/fi/ravintola/turku/grill-it-marina-turku/menu/lounas",
       "items": [
-        "Talon friteerattua kanaa, valkosipulimajoneesia ja lime-tomaattisalsaa",
-        "Mausteista munakoiso-kikhernepaistosta"
+        "Perinteiset lihapullat ja kermaista pippurikastiketta, etikkakurkkua ja puolukkahilloa",
+        "Yrttinen kurpitsa-bataattivuoka härkiksellä"
       ],
       "status": "ok",
       "message": ""
