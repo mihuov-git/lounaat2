@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T08:43:31.991Z",
-  "dateLabel": "keskiviikkona 23.12.2026",
-  "weekdayName": "keskiviikko",
+  "generatedAt": "2026-12-24T08:45:52.698Z",
+  "dateLabel": "torstaina 24.12.2026",
+  "weekdayName": "torstai",
   "mode": "automatic",
   "results": [
     {
@@ -31,11 +31,11 @@
       "price": "13,50 €",
       "url": "https://www.frescoravintolat.fi/lounas/aitiopaikan-lounaslista/",
       "items": [
-        "13,50 €",
-        "Sisältää lämpimän ruuan, monipuolisen salaattipöydän, FresCon leivät ja levitteen, ruokajuomana kotikalja ja vesi sekä jälkiruokakahvi tai -tee.",
-        "12,10 €",
-        "Sisältää päivän keiton, monipuolisen salaattipöydän, FresCon leivät ja levitteen, ruokajuomana kotikalja ja vesi sekä jälkiruokakahvi tai -tee.",
-        "Villa Lokari, Eurajoki"
+        "Porsaan paistia BBQ M,G, viipaleperunat M,G",
+        "Puna-ahventa fenkoli-voikastikkeella L,G, tilliperunat L,G",
+        "Tofu Korma V,M,G, basmatiriisi M,G",
+        "Palsternakkakeittoa L,G",
+        "13,50 €"
       ],
       "status": "ok",
       "message": ""
