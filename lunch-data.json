@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T08:45:52.698Z",
-  "dateLabel": "torstaina 24.12.2026",
-  "weekdayName": "torstai",
+  "generatedAt": "2026-12-25T08:56:35.330Z",
+  "dateLabel": "perjantaina 25.12.2026",
+  "weekdayName": "perjantai",
   "mode": "automatic",
   "results": [
     {
@@ -30,15 +30,9 @@
       "subtitle": "Fresco Ravintolat",
       "price": "13,50 €",
       "url": "https://www.frescoravintolat.fi/lounas/aitiopaikan-lounaslista/",
-      "items": [
-        "Porsaan paistia BBQ M,G, viipaleperunat M,G",
-        "Puna-ahventa fenkoli-voikastikkeella L,G, tilliperunat L,G",
-        "Tofu Korma V,M,G, basmatiriisi M,G",
-        "Palsternakkakeittoa L,G",
-        "13,50 €"
-      ],
-      "status": "ok",
-      "message": ""
+      "items": [],
+      "status": "missing",
+      "message": "Tämän päivän rivejä ei löytynyt lähdesivulta."
     }
   ]
 }
